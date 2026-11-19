@@ -13,15 +13,14 @@ I'm a Fullstack Developer.
 ``` js
 const kaleb = {
     personal: {
-        pronouns: 'he' || 'him',
         study: "Computer Engineering at UnB",
-        interests: ['music', 'games', 'pop culture'],
+        interests: ['music', 'games', 'dance'],
         motivation: "Crafting experiences that are engaging, accessible, and user-centric",
     },
     technical: {
         technologies: {
             Frameworks: ['React', 'React Native', 'Inertia.js', 'Ruby On Rails', 'Tauri'],
-            Container: ['Docker', 'Kubernetes'],
+            DevOps: ['Docker', 'Kubernetes', 'ArgoCD'],
             Languages: ['TypeScript', 'Ruby', 'Rust'],
         },
         architecture: ['Single Page Applications', 'Mobile First', 'Feature First'],
