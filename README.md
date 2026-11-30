@@ -1,18 +1,10 @@
 ## Hi, I'm Kaleb! 👋
 
-<div align="center">
-  
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" />
-
-I'm a Fullstack Developer.
-
-<details>
-  <summary> More about me </summary>
-<div align="left">
  
 ``` js
 const kaleb = {
     personal: {
+        email: "kalebunb@gmail.com",
         study: "Computer Engineering at UnB",
         interests: ['music', 'games', 'dance'],
         motivation: "Crafting experiences that are engaging, accessible, and user-centric",
@@ -27,9 +19,19 @@ const kaleb = {
     }
 }
 ```
-  </div>
-</details>
 
-[![Gmail](https://img.shields.io/twitter/url?label=email&logo=gmail&style=social&url=http%3A%2F%2Fmailto%3Akalebhenriquebr%40gmail.com)](mailto:kalebhenriquebr@gmail.com)
-[![Linkedin: kalebhenrique](https://img.shields.io/badge/-kalebhenrique-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kalebhenrique/)](https://www.linkedin.com/in/kalebhenrique/)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/kalebhenrique/kalebhenrique/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/kalebhenrique/kalebhenrique/output/github-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/kalebhenrique/kalebhenrique/output/github-snake.svg"
+  />
+</picture>
 </div>
