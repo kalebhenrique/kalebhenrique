@@ -3,20 +3,19 @@
  
 ``` js
 const kaleb = {
-    personal: {
-        email: "kalebunb@gmail.com",
-        study: "Computer Engineering at UnB",
-        interests: ['music', 'games', 'dance'],
-        motivation: "Crafting experiences that are engaging, accessible, and user-centric",
-    },
-    technical: {
-        technologies: {
-            Frameworks: ['React', 'React Native', 'Inertia.js', 'Ruby On Rails', 'Tauri'],
-            DevOps: ['Docker', 'Kubernetes', 'ArgoCD'],
-            Languages: ['TypeScript', 'Ruby', 'Rust'],
-        },
-        architecture: ['Single Page Applications', 'Mobile First', 'Feature First'],
-    }
+  personal: {
+    email:       "kalebunb@gmail.com",
+    study:       "Computer Engineering at UnB",
+    interests:   ["music", "games", "dance"],
+    motivation:  "Crafting experiences that are engaging, accessible, and user-centric",
+  },
+  technical: {
+    Frameworks:  ["React", "React Native", "Inertia.js", "Ruby On Rails", "Tauri"],
+    DevOps:      ["Docker", "Kubernetes", "ArgoCD"],
+    Languages:   ["TypeScript", "Ruby", "Rust"],
+  },
+  architecture:  ["Clean Architecture", "Single Page Applications", "Mobile First"],
+  }
 }
 ```
 
